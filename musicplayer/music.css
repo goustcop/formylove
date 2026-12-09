@@ -1,0 +1,196 @@
+html,
+body,
+body *,
+body *::before,
+body *::after {
+  cursor: url("../cursor.cur") 0 0, auto !important;
+}
+
+body {
+    padding: clamp(3rem, 3rem, 3rem);
+}
+
+ul {
+    display: flex;
+    gap:20px;
+    font-size: large;
+    justify-content: center;
+}
+
+body {
+    background-image:url(../assets/mixing.png);
+    background-size: 200px;
+    min-height: 100vh;
+    margin: 2rem;
+    display: grid;
+    place-items: center;
+}
+
+p {
+    font-size: large;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.now-playing {
+    box-sizing: border-box;
+    width: min(100%, 48rem);
+    margin: 0.5rem 0 1.5rem;
+    padding: 0.75rem 1rem;
+    border: 2px solid #777;
+    background: #f0f0f0;
+    box-shadow: inset 1px 1px #fff;
+}
+
+.now-playing-heading {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: baseline;
+}
+
+.now-playing-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.now-playing-label {
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.now-playing h2 {
+    margin: 0.4rem 0;
+    font-size: 1.2rem;
+    overflow-wrap: anywhere;
+}
+
+.now-playing-artist,
+.now-playing-annotation {
+    margin: 0.35rem 0 0;
+    font-size: 1rem;
+}
+
+.now-playing-annotation {
+    max-height: 10rem;
+    overflow: auto;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+[role="tabpanel"][hidden] {
+    display: none !important;
+}
+
+.track-notes {
+    white-space: pre-wrap;
+}
+
+/* Keep the cover in front, with a record peeking out behind it. */
+.music-player {
+    position: relative;
+    width: 270px;
+    max-width: 100%;
+    aspect-ratio: 3 / 2;
+}
+
+.track-cover {
+    position: relative;
+    z-index: 2;
+    display: block;
+    width: calc(100% * 2 / 3);
+    height: 100%;
+    object-fit: cover;
+}
+
+.disc {
+    position: absolute;
+    top: 5%;
+    right: 0;
+    width: 60%;
+    height: 90%;
+    object-fit: cover;
+    border-radius: 50%;
+    z-index: 1;
+    animation: disc-spin 4s linear infinite;
+    animation-play-state: paused;
+}
+
+.music-player.is-playing .disc {
+    animation-play-state: running;
+}
+
+@keyframes disc-spin {
+    to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .disc { animation: none; }
+}
+
+.track-card audio {
+    width: 100%;
+}
+
+.track-card h3,
+.track-card p {
+    margin: 0;
+}
+
+.track-notes {
+    align-self: stretch;
+    overflow-wrap: anywhere;
+}
+
+.music-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.track-card {
+    width: 300px;
+    max-width: 100%;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.search-input {
+    margin-bottom: 1rem;
+    margin-top: 100px;
+    padding: 0.5rem;
+    font-size: 1rem;
+    width: 100%;
+}
+
+.crate-search {
+    margin: 1rem 0;
+    padding: 0.5rem;
+    font-size: 1rem;
+    width: min(100%, 32rem);
+}
+
+.playback-controls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+    margin: 0.5rem 0 1rem;
+}
+
+.playback-controls button[aria-pressed="true"] {
+    outline: 2px solid currentColor;
+    outline-offset: 1px;
+    font-weight: bold;
+}

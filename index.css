@@ -1,0 +1,77 @@
+html,
+body,
+body *,
+body *::before,
+body *::after {
+  cursor: url("cursor.cur") 0 0, auto !important;
+}
+
+ul {
+    display: flex;
+    gap:20px;
+    font-size: large;
+    justify-content: center;
+}
+
+body {
+    background-image: url(assets/mixing.png);
+    min-height: 100vh;
+    margin: 2rem;
+    display: grid;
+    place-items: center;
+}
+
+p {
+    font-size: medium;
+}
+
+#image {
+    display: none;
+}
+.popup {
+      margin: 70px auto;
+      width: 500px;
+      position: relative;
+      z-index: 999;
+      background: transparent;    
+    }
+    .overlay {
+        position: fixed;
+        inset: 0;
+        visibility: hidden;
+        opacity: 0;
+        background: transparent;
+        z-index: 999;
+        display: grid;
+                place-items: center;
+    }
+    .overlay:target {
+        visibility: visible;
+        opacity: 1;
+}
+
+.popupwindow {
+    position: relative;
+    background: #C0C0C0; 
+    border-right: 1px black;
+    border-left: 1px black;
+    border-radius: 0px 0px 15px 15px;
+    padding: 10px;
+    height: 400px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+}
+
+.popup-close {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    display: grid;
+    place-items: center;
+    width: 28px;
+    height: 28px;
+    border: 1px solid #555;
+    background: #e8e8e8;
+    color: #111;
+    font: bold 20px/1 sans-serif;
+    text-decoration: none;
+}

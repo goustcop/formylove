@@ -1,0 +1,85 @@
+{
+  "notice": "Artwork belongs to its respective rights holders. Source listings are recorded for attribution; inclusion is not a grant of reuse rights.",
+  "covers": [
+    {
+      "id": 1,
+      "file": "fall-out-boy-mania.jpg",
+      "trackName": "The Last of the Real Ones",
+      "artistName": "Fall Out Boy",
+      "collectionName": "M A N I A",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b0/f0/25/b0f02563-bada-8c58-93fc-132884946a7a/17UMGIM94999.rgb.jpg/100x100bb.jpg",
+      "trackViewUrl": "https://music.apple.com/us/album/the-last-of-the-real-ones/1440903263?i=1440903527&uo=4",
+      "downloadUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b0/f0/25/b0f02563-bada-8c58-93fc-132884946a7a/17UMGIM94999.rgb.jpg/600x600bb.jpg"
+    },
+    {
+      "id": 2,
+      "file": "bug-hunter-2-bed-2-bath.jpg",
+      "trackName": "2 Bed, 2 Bath (And a Ghost)",
+      "artistName": "Bug Hunter",
+      "collectionName": "2 Bed, 2 Bath (And a Ghost) - Single",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/6a/9f/00/6a9f009f-dd6e-4c77-ddd1-1b087007e4a1/artwork.jpg/100x100bb.jpg",
+      "trackViewUrl": "https://music.apple.com/us/album/2-bed-2-bath-and-a-ghost/1619115297?i=1619115299&uo=4",
+      "downloadUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/6a/9f/00/6a9f009f-dd6e-4c77-ddd1-1b087007e4a1/artwork.jpg/600x600bb.jpg"
+    },
+    {
+      "id": 3,
+      "file": "pink-floyd-wish-you-were-here.jpg",
+      "trackName": "Wish You Were Here",
+      "artistName": "Pink Floyd",
+      "collectionName": "Wish You Were Here",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/aa/e0/ab/aae0ab6a-d906-a189-81bf-70b56aa43f7a/886445635843.jpg/100x100bb.jpg",
+      "trackViewUrl": "https://music.apple.com/us/album/wish-you-were-here/1065973975?i=1065973980&uo=4",
+      "downloadUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/aa/e0/ab/aae0ab6a-d906-a189-81bf-70b56aa43f7a/886445635843.jpg/600x600bb.jpg"
+    },
+    {
+      "id": 4,
+      "file": "chappell-roan-midwest-princess.jpg",
+      "trackName": "Picture You",
+      "artistName": "Chappell Roan",
+      "collectionName": "The Rise and Fall of a Midwest Princess",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/fb/65/cb/fb65cb0f-4260-d740-d6f5-bb80c9c27c1b/23UMGIM84225.rgb.jpg/100x100bb.jpg",
+      "trackViewUrl": "https://music.apple.com/us/album/picture-you/1698723205?i=1698723324&uo=4",
+      "downloadUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/fb/65/cb/fb65cb0f-4260-d740-d6f5-bb80c9c27c1b/23UMGIM84225.rgb.jpg/600x600bb.jpg"
+    },
+    {
+      "id": 5,
+      "file": "queen-a-day-at-the-races.jpg",
+      "trackName": "Good Old-Fashioned Lover Boy",
+      "artistName": "Queen",
+      "collectionName": "A Day At The Races (Deluxe Edition)",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/54/7c/fb/547cfbf0-1df2-9907-20a9-b486d3e832c4/602527644202.jpg/100x100bb.jpg",
+      "trackViewUrl": "https://music.apple.com/us/album/good-old-fashioned-lover-boy/6781024048?i=6781024340&uo=4",
+      "downloadUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/54/7c/fb/547cfbf0-1df2-9907-20a9-b486d3e832c4/602527644202.jpg/600x600bb.jpg"
+    },
+    {
+      "id": 6,
+      "file": "jiji-no1-fangirl.jpg",
+      "trackName": "No.1 Fangirl (feat. jomm)",
+      "artistName": "JiJi",
+      "collectionName": "No.1 Fangirl (feat. jomm) - Single",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/20/6c/d9206c08-4c21-bdba-1ed6-11abfdfb7097/artwork.jpg/100x100bb.jpg",
+      "trackViewUrl": "https://music.apple.com/us/album/no-1-fangirl-feat-jomm/1848048969?i=1848048970&uo=4",
+      "downloadUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/20/6c/d9206c08-4c21-bdba-1ed6-11abfdfb7097/artwork.jpg/600x600bb.jpg"
+    },
+    {
+      "id": 7,
+      "file": "onerepublic-waking-up.jpg",
+      "trackName": "Secrets",
+      "artistName": "OneRepublic",
+      "collectionName": "Waking Up",
+      "artworkUrl100": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ae/f9/7e/aef97e15-b06b-d6b6-711c-89619b37b0ba/19UMGIM37561.rgb.jpg/100x100bb.jpg",
+      "trackViewUrl": "https://music.apple.com/us/album/secrets/1461280395?i=1461280403&uo=4",
+      "downloadUrl": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ae/f9/7e/aef97e15-b06b-d6b6-711c-89619b37b0ba/19UMGIM37561.rgb.jpg/600x600bb.jpg"
+    },
+    {
+      "id": 8,
+      "file": "narcissist-cookbook-eden-disorder.jpg",
+      "trackName": "Ghost Stories",
+      "artistName": "The Narcissist Cookbook",
+      "collectionName": "Eden Disorder",
+      "artworkUrl100": "https://f4.bcbits.com/img/a4177970158_5.jpg",
+      "trackViewUrl": "https://thenarcissistcookbook.bandcamp.com/track/ghost-stories",
+      "downloadUrl": "https://f4.bcbits.com/img/a4177970158_5.jpg"
+    }
+  ]
+}

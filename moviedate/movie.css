@@ -1,0 +1,33 @@
+html,
+body,
+body *,
+body *::before,
+body *::after {
+  cursor: url("../cursor.cur") 0 0, auto !important;
+}
+
+ul {
+    display: flex;
+    gap:20px;
+    font-size: large;
+    justify-content: center;
+}
+
+body {
+    background-image:url(../assets/disc.png);
+    background-size: 120px;
+    min-height: 100vh;
+    margin: 2rem;
+    display: grid;
+    place-items: center;
+}
+
+p {
+    font-size: large;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}

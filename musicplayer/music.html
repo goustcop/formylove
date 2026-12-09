@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Groove Central Records</title>
+    <link rel="stylesheet" href="https://unpkg.com/98.css">
+    <link rel="stylesheet" href="music.css">
+</head>
+<body>
+    <div class="window">
+        <div class="title-bar">
+            <div class="title-bar-text">Homepage</div>
+            <div class="title-bar-controls">
+            <button aria-label="Minimize"></button>
+            <button aria-label="Maximize"></button>
+            <button aria-label="Close"></button>
+            </div>
+        </div>
+        <div class="window-body">
+            <nav>
+                <ul>
+                    <li><a href="../moviedate/movie.html">Movie Date Picker</a></li>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="../letters/letters.html">Letters</a></li>
+                    <li><a href="../sidequests/sidequest.html">Sidequests</a></li>
+                </ul>
+            </nav>
+                <div id="homepage" class="homepage">
+                    <header>
+                        <h1>Groove Central Records</h1>
+
+                    </header>
+                    <main>
+                        <p> Welcome to your personal record shop! Take a seat and pick anything you would like!</p>
+                            <section class="now-playing" aria-label="Now playing">
+                                <div class="now-playing-heading">
+                                    <span class="now-playing-label">NOW PLAYING</span>
+                                    <div class="now-playing-controls">
+                                        <span id="nowPlayingStatus" role="status" aria-live="polite">Nothing playing</span>
+                                        <button id="nowPlayingPrevious" type="button" aria-label="Previous song" disabled>Previous</button>
+                                        <button id="nowPlayingToggle" type="button" disabled>Play</button>
+                                        <button id="nowPlayingNext" type="button" aria-label="Next song" disabled>Next</button>
+                                    </div>
+                                </div>
+                                <h2 id="nowPlayingTitle">Choose a track</h2>
+                                <p id="nowPlayingArtist" class="now-playing-artist" hidden></p>
+                                <p id="nowPlayingAnnotation" class="now-playing-annotation" hidden></p>
+                            </section>
+                            <menu role="tablist">
+                                <button type="button" role="tab" id="crates-tab" aria-selected="true" aria-controls="crates">Record crates</button>
+                                <button type="button" role="tab" id="booth-tab" aria-selected="false" aria-controls="booth" tabindex="-1">Listening booth</button>
+                            </menu>
+                            <article role="tabpanel" id="crates" aria-labelledby="crates-tab" tabindex="0">
+                                <h2>In the Crates</h2>
+                                <input class="crate-search" type="search" id="crateSearch" placeholder="Search the crates..." aria-label="Search the record crates">
+                                <div class="playback-controls" data-playback-controls="crateList" aria-label="Crate playback options">
+                                    <button type="button" data-mode="shuffle" aria-pressed="false">Shuffle</button>
+                                    <button type="button" data-mode="continuous" aria-pressed="false">Continuous</button>
+                                    <button type="button" data-mode="loop" aria-pressed="false">Loop</button>
+                                </div>
+                                <div class="music-list" id="crateList" aria-live="polite"></div>
+                            </article>
+                            <article class="booth" role="tabpanel" id="booth" aria-labelledby="booth-tab" tabindex="0" hidden>
+                                <input class="search-input" type="text" id="search" placeholder="Search for a song...">
+                                <div class="playback-controls" data-playback-controls="musicList" aria-label="Listening booth playback options">
+                                    <button type="button" data-mode="shuffle" aria-pressed="false">Shuffle</button>
+                                    <button type="button" data-mode="continuous" aria-pressed="false">Continuous</button>
+                                    <button type="button" data-mode="loop" aria-pressed="false">Loop</button>
+                                </div>
+                                <div class="music-list" id="musicList" aria-live="polite"></div>
+                            </article>
+                    </main>
+                </div>
+        </div>
+    </div>
+    <script src="music.js" defer></script>
+</body>
+</html>

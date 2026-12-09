@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://unpkg.com/98.css">
+    <link rel="stylesheet" href="letters.css">
+    <script src="letters.js" defer></script>
+</head>
+<body>
+
+
+    <div class="window">
+        <div class="title-bar">
+            <div class="title-bar-text">Homepage</div>
+            <div class="title-bar-controls">
+            <button aria-label="Minimize"></button>
+            <button aria-label="Maximize"></button>
+            <button aria-label="Close"></button>
+            </div>
+        </div>
+        <div class="window-body">
+            <nav>
+                <ul>
+                    <li><a href="../moviedate/movie.html">Movie Date Picker</a></li>
+                    <li><a href="../musicplayer/music.html">Music Player</a></li>
+                    <li><a href="../letters/letters.html">Letters</a></li>
+                    <li><a href="../sidequests/sidequest.html">Sidequests</a></li>
+                </ul>
+            </nav>
+                <div id="homepage" class="homepage">
+                    <header>
+                        <h1>Letters for Abby</h1>
+                    </header>
+                    <main>
+                        <p>This is a silly little collection of letters for you. Dont open them all at once, open them when you need them. When you feel lonely, when you feel sad, Remeber that people do care about you and love you. I love you. And i always will.</p>
+                        <section class="letter-list" aria-label="Letters from your people">
+                            <button class="letter-card" type="button" data-dialog="thomas-note" aria-haspopup="dialog">
+                                <img src="assets/windowslogo.svg" alt="">
+                                <span>Thomas</span>
+                            </button>
+                            <button class="letter-card" type="button" data-dialog="gram-note" aria-haspopup="dialog">
+                                <img src="assets/windowslogo.svg" alt="">
+                                <span>Gram</span>
+                            </button>
+                            <button class="letter-card" type="button" data-dialog="levi-note" aria-haspopup="dialog">
+                                <img src="assets/windowslogo.svg" alt="">
+                                <span>Levi</span>
+                            </button>
+                            <button class="letter-card" type="button" data-dialog="vi-note" aria-haspopup="dialog">
+                                <img src="assets/windowslogo.svg" alt="">
+                                <span>VI</span>
+                            </button>
+                            <button class="letter-card" type="button" data-dialog="josh-note" aria-haspopup="dialog">
+                                <img src="assets/windowslogo.svg" alt="">
+                                <span>josh</span>
+                            </button>
+                            <button class="letter-card" type="button" data-dialog="ray-note" aria-haspopup="dialog">
+                                <img src="assets/windowslogo.svg" alt="">
+                                <span>Ray</span>
+                            </button>
+                        </section>
+                    </main>
+                </div>
+        </div>
+    </div>
+
+    <dialog class="window letter-dialog" id="thomas-note" aria-labelledby="thomas-title">
+        <div class="title-bar">
+            <div class="title-bar-text" id="thomas-title">A letter from Thomas</div>
+            <div class="title-bar-controls">
+                <button type="button" aria-label="Close" data-close-dialog></button>
+            </div>
+        </div>
+        <div class="window-body">
+            <p>Back in like 2020 I lost a lot of respect from a lot of people because of a stupid dare I made, nobody took me or my feelings seriously, they pretty much all saw me as an idiot, one person even said they lost all respect for me. But Abby stook up for me, she came to me telling me that she was disgusted by the ways she saw people were disrespecting me and in that moment I finally felt like I was being viewed as a real person who made a dumb mistake rather than just an idiot who shouldn’t be respected or taken seriously.</p>
+        </div>
+    </dialog>
+
+    <dialog class="window letter-dialog" id="gram-note" aria-labelledby="gram-title">
+        <div class="title-bar">
+            <div class="title-bar-text" id="gram-title">A letter from Gram</div>
+            <div class="title-bar-controls">
+                <button type="button" aria-label="Close" data-close-dialog></button>
+            </div>
+        </div>
+        <div class="window-body">
+            <p>"my favorite memory of you, abby, is when you walked me out of the first birthday i spent with you, and when there wasn't any other words to say, we hugged and i went home feeling how lucky i was to be in your life. second would probably be when we listened to vi explain skibbidi toilet for half and hour and kept looking at each other like 'bruh' lol"</p>
+        </div>
+    </dialog>
+
+    <dialog class="window letter-dialog" id="levi-note" aria-labelledby="levi-title">
+        <div class="title-bar">
+            <div class="title-bar-text" id="levi-title">A letter from Levi</div>
+            <div class="title-bar-controls">
+                <button type="button" aria-label="Close" data-close-dialog></button>
+            </div>
+        </div>
+        <div class="window-body">
+            <p>I cant choose one. Honestly, it changes everytime. if i were to awnser right now, it would be just that. Right now. Sitting outside, talking to you about plans for the future, birthday plans, budgeting. Its the little things. The little things that happen everyday. I may not remember much, but you make the now i do remember amazing every second your there. I cannot express ever how much you have made everyday perfect. No matter what happens i wouldnt change a thing. Not matter how bad or tough life gets, its the best life if i get to be with you.</p>
+        </div>
+    </dialog>
+    <dialog class="window letter-dialog" id="vi-note" aria-labelledby="vi-title">
+        <div class="title-bar">
+            <div class="title-bar-text" id="vi-title">A letter from VI</div>
+            <div class="title-bar-controls">
+                <button type="button" aria-label="Close" data-close-dialog></button>
+            </div>
+        </div>
+        <div class="window-body">
+            <p>I still vividly remember your 18th birthday extravaganza and the amount of passion, determination, and sheer craziness you went through to make sure your vision was being put into fruition, and I know for sure you’ll always put that same amount of energy in every project you touch, keep up the great work girl!!!!</p>
+        </div>
+    </dialog>
+
+    <dialog class="window letter-dialog" id="josh-note" aria-labelledby="josh-title">
+        <div class="title-bar">
+            <div class="title-bar-text" id="josh-title">A letter from josh</div>
+            <div class="title-bar-controls">
+                <button type="button" aria-label="Close" data-close-dialog></button>
+            </div>
+        </div>
+        <div class="window-body">
+            <p>happy birthday from your birthday twin! Remember I will always be 1 year older than you!</p>
+        </div>
+    </dialog>
+
+    <dialog class="window letter-dialog" id="ray-note" aria-labelledby="ray-title">
+        <div class="title-bar">
+            <div class="title-bar-text" id="ray-title">A letter from Ray</div>
+            <div class="title-bar-controls">
+                <button type="button" aria-label="Close" data-close-dialog></button>
+            </div>
+        </div>
+        <div class="window-body">
+            <p>I remember the first time I met Abby she straight up punched Vi in the stomach. Then she deadass looked at me and said “wow your a lot shorter than I thought you would be in person.” It’s been an honor getting to witness how she has changed as a person and grown into herself. I am very proud to call her my friend :D</p>
+        </div>
+    </dialog>
+</body>
+</html>

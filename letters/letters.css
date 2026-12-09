@@ -1,0 +1,93 @@
+html,
+body,
+body *,
+body *::before,
+body *::after {
+  cursor: url("cursor.cur") 0 0, auto !important;
+}
+
+ul {
+    display: flex;
+    gap:20px;
+    font-size: large;
+    justify-content: center;
+}
+
+body {
+    background-image: url(../assets/mixing.png);
+    min-height: 100vh;
+    margin: 2rem;
+    display: grid;
+    place-items: center;
+}
+
+p {
+    font-size: medium;
+}
+
+.letter-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    margin: 2rem 0 1rem;
+}
+
+.letter-card {
+    display: grid;
+    justify-items: center;
+    gap: 0.5rem;
+    min-width: 6rem;
+    padding: 0.75rem;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font: inherit;
+    cursor: pointer;
+}
+
+.letter-card img {
+    width: 5rem;
+    height: 5rem;
+    object-fit: contain;
+}
+
+.letter-card:hover img,
+.letter-card:focus-visible img {
+    transform: translateY(-3px);
+}
+
+.letter-card:focus-visible {
+    outline: 2px dotted currentColor;
+    outline-offset: 3px;
+}
+
+.letter-dialog {
+    width: min(34rem, calc(100vw - 2rem));
+    max-height: calc(100vh - 2rem);
+    padding: 0;
+    overflow: auto;
+}
+
+.letter-dialog::backdrop {
+    background: rgb(0 0 0 / 45%);
+}
+
+.letter-dialog .window-body {
+    line-height: 1.5;
+}
+
+@media (max-width: 480px) {
+    body {
+        margin: 1rem;
+    }
+
+    .letter-list {
+        gap: 0.5rem;
+    }
+
+    .letter-card img {
+        width: 4rem;
+        height: 4rem;
+    }
+}
